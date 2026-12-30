@@ -80,3 +80,10 @@
 - **Kaise Mila:** Blog author link (`/blogs?userId=<GUID>`) se `carlos` ka GUID mila -> `/my-account?id=<GUID>` mein daala -> `carlos` ki API key mil gayi!
 - **Key Lesson:** Sirf random UUID lagane se IDOR nahi rukta (agar UUID kahin bhi public leak ho jaaye).
 - **Fix:** (1) Har private API par server-side **ownership check** lagao (`requested_id == session.user_id -> warna 403`). (2) Internal user GUIDs ko public URLs/pages mein expose mat karo.
+# Lab 7 — Data Leakage in Redirect Response (302)
+
+- **Official Name:** Broken Access Control (`OWASP A01`) — Execution After Redirect / EAR (`CWE-698` / `CWE-200`)
+- **Saral Naam:** Redirect (`302`) bol kar rokna, par `return/exit` bhool jaane ki wajah se private data body mein leak kar dena
+- **Burp Steps:** Login (`wiener:peter`) -> `GET /my-account?id=wiener` -> `Send to Repeater` -> `?id=carlos` -> `Send` (`302 Found`) -> redirect follow mat karo -> Response body mein `carlos` ki API key mil jayegi!
+- **Real Audit Tip:** `302` redirect dikhne par `Content-Length` dekho — normal redirect chhota hota hai, bada size = leak ho sakta hai!
+- **Fix:** Har redirect header ke turant baad **`return;` / `exit();`** lagao (taaki aage ka private code execute hi na ho).
