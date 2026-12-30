@@ -17,6 +17,7 @@ Welcome! I help startups, web agencies, and builders catch functional bugs, brok
 - [Sample Bug Report — Mass Assignment (High)](./sample-bug-report-mass-assignment.md)
 - [Day 1 Notes — Broken Access Control (4 Solved Labs)](./day-1-access-control.md)
 - [Authorized Pre-Launch QA & Basic Security Checklist](./pre-launch-audit-checklist.md)
+- [Sample API & QA Test Cases (10 Checks)](./sample-api-test-cases.md)
 ## Tools Used
 `Burp Suite` • `Browser DevTools` • `Postman` • `GitHub`
 
