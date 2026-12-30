@@ -23,4 +23,5 @@ Welcome! I help startups, web agencies, and builders catch functional bugs, brok
 
 ## Contact
 Available for **authorized Pre-Launch QA & Basic Security Audits** and **Website + API setups**.  
+- Hire me on Fiverr: https://www.fiverr.com/ankit_qa_sec/do-pre-launch-qa-testing-api-testing-and-basic-web-security-audit
 *(Add your email / LinkedIn / Fiverr link here once created.)*
