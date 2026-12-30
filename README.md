@@ -1,1 +1,25 @@
-# qa-security-notes
+# QA, API Testing & Web Security Portfolio
+
+Welcome! I help startups, web agencies, and builders catch functional bugs, broken APIs, and common web security issues **before launch** — strictly through **authorized, permission-based testing**.
+
+---
+
+## Services Offered (Authorized Testing Only)
+- **Pre-Launch Functional QA:** Forms, login/signup flows, mobile/desktop responsiveness, console & API error checks.
+- **Basic Web & API Security Check:** Auth/session checks, Access Control (IDOR / Mass Assignment), exposed keys/data leaks, file upload validation, security headers.
+- **Developer-Ready Reporting:** Clear PDF report (Steps to Reproduce, Impact, Exact Fix) + short walkthrough video + 1 free retest.
+
+> **Ethics & Scope:** All testing is performed strictly with **written permission** on staging/test accounts. Practice notes below are from **PortSwigger Web Security Academy** controlled labs.
+
+---
+
+## Sample Reports & Notes
+- [Sample Bug Report — Mass Assignment (High)](./sample-bug-report-mass-assignment.md)
+- [Day 1 Notes — Broken Access Control (4 Solved Labs)](./day-1-access-control.md)
+
+## Tools Used
+`Burp Suite` • `Browser DevTools` • `Postman` • `GitHub`
+
+## Contact
+Available for **authorized Pre-Launch QA & Basic Security Audits** and **Website + API setups**.  
+*(Add your email / LinkedIn / Fiverr link here once created.)*
