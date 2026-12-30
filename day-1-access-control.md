@@ -74,3 +74,9 @@
 - **Saral Naam:** URL mein apna ID (`wiener`) badal kar dusre user (`carlos`) ka data dekhna
 - **Burp Steps:** `wiener:peter` se login -> `GET /my-account?id=wiener` -> `Send to Repeater` -> `?id=carlos` karke `Send` -> Response se `carlos` ki API key copy -> `Submit solution`.
 - **Fix:** URL se aane wale `id` par bharosa mat karo — server-side **session** se logged-in user verify karo (`if requested_id != session.user_id -> 403 Forbidden`).
+## Lab 6 — User ID controlled by request parameter, with unpredictable user IDs (GUID Leak + IDOR)
+- **Vulnerability Name:** IDOR / BOLA (`CWE-639` / OWASP `API1:2023`) + User ID/GUID Disclosure
+- **Saral Naam:** Public page se random UUID uthakar private account page par chipkana
+- **Kaise Mila:** Blog author link (`/blogs?userId=<GUID>`) se `carlos` ka GUID mila -> `/my-account?id=<GUID>` mein daala -> `carlos` ki API key mil gayi!
+- **Key Lesson:** Sirf random UUID lagane se IDOR nahi rukta (agar UUID kahin bhi public leak ho jaaye).
+- **Fix:** (1) Har private API par server-side **ownership check** lagao (`requested_id == session.user_id -> warna 403`). (2) Internal user GUIDs ko public URLs/pages mein expose mat karo.
