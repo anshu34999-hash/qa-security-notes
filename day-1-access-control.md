@@ -69,3 +69,8 @@
   - OWASP WSTG & OWASP API Security Top 10
   - `PayloadsAllTheThings` & `cheatsheetseries.owasp.org`
 - **Fix:** Har endpoint par strict **allow-list** — sirf allowed fields (e.g., `email`) accept karo; `roleid`, `isAdmin`, `balance` kabhi auto-update mat hone do.
+## Lab 5 — User ID controlled by request parameter (IDOR)
+- **Vulnerability Name:** Horizontal Privilege Escalation / IDOR (`CWE-639`) / OWASP API1:2023 (`BOLA`)
+- **Saral Naam:** URL mein apna ID (`wiener`) badal kar dusre user (`carlos`) ka data dekhna
+- **Burp Steps:** `wiener:peter` se login -> `GET /my-account?id=wiener` -> `Send to Repeater` -> `?id=carlos` karke `Send` -> Response se `carlos` ki API key copy -> `Submit solution`.
+- **Fix:** URL se aane wale `id` par bharosa mat karo — server-side **session** se logged-in user verify karo (`if requested_id != session.user_id -> 403 Forbidden`).
