@@ -19,6 +19,7 @@ Welcome! I help startups, web agencies, and builders catch functional bugs, brok
 - [Authorized Pre-Launch QA & Basic Security Checklist](./pre-launch-audit-checklist.md)
 - [Sample API & QA Test Cases (10 Checks)](./sample-api-test-cases.md)
 - - [Day 2 Notes — Authentication & 2FA/ATO (3 Solved Labs)](./day-2-authentication.md)
+  - - [Sample Bug Report #2 — Password Reset Account Takeover (Critical/High)](./sample-bug-report-password-reset-ato.md)
 ## Tools Used
 `Burp Suite` • `Browser DevTools` • `Postman` • `GitHub`
 
