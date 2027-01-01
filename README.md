@@ -21,6 +21,7 @@ Welcome! I help startups, web agencies, and builders catch functional bugs, brok
 - - [Day 2 Notes — Authentication & 2FA/ATO (3 Solved Labs)](./day-2-authentication.md)
 - - [Sample Bug Report #2 — Password Reset Account Takeover (Critical/High)](./sample-bug-report-password-reset-ato.md)
 - - [Day 3 Notes — File Upload, Path Traversal & SQLi (5 Solved Labs)](./day-3-upload-path-sqli.md)
+- - [Sample Bug Report #3 — SQL Injection Login Bypass (Critical)](./sample-bug-report-sqli-login-bypass.md)
 ## Tools Used
 `Burp Suite` • `Browser DevTools` • `Postman` • `GitHub`
 
